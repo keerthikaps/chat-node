@@ -1,7 +1,27 @@
-<div class="chat-container">
+<div class="chat">
+  <div class="chat-title">
+    <h1>Mr</h1>
+    <h2>Welcome</h2>
+    <figure class="avatar">
+      <img src="https://www.pikpng.com/pngl/b/109-1099794_ios-emoji-emoji-iphone-ios-heart-hearts-spin.png" />
+    </figure>
+  </div>
+  <div class="messages">
+    <div class="messages-content">
+      <div class="message new"></div>
+      <div class="message message-personal" *ngFor="let message of messages">{{ message }}</div>
+    </div>
+  </div>
+  <div class="message-box">
+    <textarea type="text" class="message-input" [(ngModel)]="newMessage" (keyup.enter)="sendMessage()" placeholder="Type message..."></textarea>
+    <button type="submit" class="message-submit" (click)="sendMessage()">Send</button>
+  </div>
+</div>
+
+<!-- <div class="chat-container">
   <div class="messages">
     <div *ngFor="let message of messages">{{ message }}</div>
   </div>
   <input [(ngModel)]="newMessage" (keyup.enter)="sendMessage()" placeholder="Type a message..." />
   <button (click)="sendMessage()">Send</button>
-</div>
+</div> -->

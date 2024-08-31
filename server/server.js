@@ -29,9 +29,6 @@ io.on('connection', (socket) => {
   console.log('A user connected');
 });
 
-
-
-
 const port = process.env.PORT || 3000;
 server.listen(port, () => {
   console.log(`Server running on port ${port}`);
